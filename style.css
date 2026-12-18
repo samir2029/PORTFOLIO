@@ -2,12 +2,19 @@
 body{
   
     background-image: url("image.png");
+    background-size: cover;
 }
 
 div{
     text-align: center;
     border-color: rgb(17, 219, 94);
 }
+
+#head{
+
+    color:rgb(93, 71, 218);
+}
+
 
 
 
