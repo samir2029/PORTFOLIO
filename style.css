@@ -1,13 +1,38 @@
 
-
 body{
   
     background-image: url("image.png");
 }
 
 div{
-
-    border-radius: 100px;
     text-align: center;
     border-color: rgb(17, 219, 94);
+}
+
+
+
+
+#new{
+    height: 100px;
+    width: 100px;
+    border-radius:50%;
+    border: 20px solid blue;
+    border-top: 20px solid white;
+    animation: spinAnimate  3s ease-in 0s infinite; 
+}
+
+#cgu{
+    color: blue;
+}
+
+
+@keyframes spinAnimate{
+    from {
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+
+    }
 }
